@@ -1,12 +1,5 @@
-Welcome to the linux wiki!
-`Заходим под root`
+Заходим под рут
+ывавы
 
-
-
-
-```
-https://github.com/NicholasLazarev/linux/wiki/Home/_edit#лжэлжлджлдждлжлд
-```
-***
-
-***
+Вводим пароль
+пыапыавы
