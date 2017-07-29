@@ -40,7 +40,7 @@ adduser
 
 Подключаем репозитории:
 
-**EPEL**
+EPEL
 
 ```
 sudo yum -y install epel-release
