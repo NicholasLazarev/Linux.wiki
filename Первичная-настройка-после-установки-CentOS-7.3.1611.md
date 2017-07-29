@@ -43,5 +43,5 @@ adduser
 EPEL
 
 ```
-sudo yum -y install epel-release
+sudo yum install epel-release
 ```
