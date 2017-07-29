@@ -3,4 +3,4 @@ ffffffff
 
 
 
-лэджэдлжлдждлждл
+https://github.com/NicholasLazarev/linux/wiki/Home/_edit#лжэлжлджлдждлжлд
