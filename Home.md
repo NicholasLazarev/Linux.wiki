@@ -1,5 +1,5 @@
 Welcome to the linux wiki!
-Заходим под root
+> Заходим под root
 ***
 
 
