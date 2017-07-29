@@ -1,5 +1,5 @@
 Welcome to the linux wiki!
-ffffffff
+Заходим под root
 
 
 ```
