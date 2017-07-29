@@ -37,3 +37,11 @@ root
 ```
 adduser
 ```
+
+Подключаем репозитории:
+
+**EPEL**
+
+```
+sudo yum -y install epel-release
+```
